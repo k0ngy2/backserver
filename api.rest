@@ -1,0 +1,88 @@
+@baseUrl = http://localhost:3000
+@contentType = application/json
+
+### Получить всех пользователей
+GET {{baseUrl}}/users
+
+### Получить пользователя по ID
+GET {{baseUrl}}/users/1
+
+### Создать нового пользователя
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "username": "john_doe",
+  "age": 25,
+  "height": 180.5,
+  "weight": 75.2,
+  "gender": "male",
+  "goal": "gain_muscle"
+}
+
+### Создать пользователя с минимальными данными
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "username": "jane_smith"
+}
+
+### Обновить пользователя (частичное обновление)
+PATCH {{baseUrl}}/users/1
+Content-Type: {{contentType}}
+
+{
+  "age": 26,
+  "weight": 76.5
+}
+
+### Обновить только имя пользователя
+PATCH {{baseUrl}}/users/1
+Content-Type: {{contentType}}
+
+{
+  "username": "john_updated"
+}
+
+### Удалить пользователя
+DELETE {{baseUrl}}/users/1
+
+### Создать несколько пользователей для тестирования
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "username": "user1",
+  "age": 20,
+  "height": 170,
+  "weight": 65,
+  "gender": "male",
+  "goal": "lose_weight"
+}
+
+###
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "username": "user2",
+  "age": 30,
+  "height": 175,
+  "weight": 80,
+  "gender": "female",
+  "goal": "gain_muscle"
+}
+
+###
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "username": "user3",
+  "age": 35,
+  "height": 185,
+  "weight": 90,
+  "gender": "male",
+  "goal": "maintain"
+}
