@@ -1,0 +1,7 @@
+-- AlterTable
+ALTER TABLE "Progress" ADD COLUMN     "gainedCarbs" DOUBLE PRECISION,
+ADD COLUMN     "gainedFat" DOUBLE PRECISION,
+ADD COLUMN     "gainedProtein" DOUBLE PRECISION,
+ADD COLUMN     "targetCarbs" DOUBLE PRECISION,
+ADD COLUMN     "targetFat" DOUBLE PRECISION,
+ADD COLUMN     "targetProtein" DOUBLE PRECISION;

@@ -1,43 +1,30 @@
 import { Injectable } from '@nestjs/common';
-import axios from 'axios';
+import OpenAI from 'openai';
 import {
   PROMPT_PHOTO_SYSTEM,
   PROMPT_TEXT_SYSTEM,
   PROMPT_VALIDATOR_SYSTEM,
   PROMPT_CORRECTOR_SYSTEM,
 } from './constants/prompts';
-import { API_URLS } from './constants/api-urls';
 import { AnalyzeFoodResponseDto } from './dto/analyze-food.dto';
-
-interface OpenAIResponse {
-  id: string;
-  choices: Array<{
-    message: {
-      content: string;
-    };
-  }>;
-  usage: {
-    prompt_tokens: number;
-    completion_tokens: number;
-    total_tokens: number;
-  };
-}
 
 @Injectable()
 export class NutritionService {
-  private apiKey: string;
-  private apiBaseUrl = API_URLS.OPENAI.CHAT_COMPLETIONS;
+  private openai: OpenAI;
 
   constructor() {
-    this.apiKey = process.env.OPENAI_API_KEY || '';
-    if (!this.apiKey) {
+    this.openai = new OpenAI({
+      apiKey: process.env.OPENAI_API_KEY,
+    });
+
+    if (!process.env.OPENAI_API_KEY) {
       console.warn('[NutritionService] OPENAI_API_KEY is not set');
     }
   }
 
   private getModel(mode: string = 'test'): string {
     if (mode === 'deployment') {
-      return 'gpt-4o';
+      return 'gpt-5';
     }
     // Default to test mode
     return 'gpt-4o-mini';
@@ -80,6 +67,38 @@ export class NutritionService {
     };
   }
 
+  private calcTotalFromPer100g(
+    response: AnalyzeFoodResponseDto,
+  ): AnalyzeFoodResponseDto {
+    if (!response.nutrition || !response.estimated_weight_g) {
+      return response;
+    }
+
+    const per100g = response.nutrition.per_100g;
+    const weight = response.estimated_weight_g;
+    const multiplier = weight / 100;
+
+    return {
+      ...response,
+      nutrition: {
+        per_100g: per100g,
+        total: {
+          calories: per100g.calories * multiplier,
+          protein: per100g.protein * multiplier,
+          fat: per100g.fat * multiplier,
+          carbs: per100g.carbs * multiplier,
+        },
+      },
+    };
+  }
+
+  private calculateAndRound(
+    response: AnalyzeFoodResponseDto,
+  ): AnalyzeFoodResponseDto {
+    const withTotal = this.calcTotalFromPer100g(response);
+    return this.roundNutrition(withTotal);
+  }
+
   async analyzePhoto(
     imageUrl: string,
     mode: string = 'test',
@@ -104,7 +123,7 @@ export class NutritionService {
 
     const validated = await this.validateAnalysis(result, mode);
 
-    return this.roundNutrition(validated);
+    return this.calculateAndRound(validated);
   }
 
   async analyzeText(
@@ -128,7 +147,7 @@ export class NutritionService {
 
     const validated = await this.validateAnalysis(result, mode);
 
-    return this.roundNutrition(validated);
+    return this.calculateAndRound(validated);
   }
 
   async validateAnalysis(
@@ -190,15 +209,33 @@ export class NutritionService {
     mode: string = 'test',
   ): Promise<AnalyzeFoodResponseDto> {
     // Step 1: Analyze photo
-    const photoAnalysis = await this.analyzePhoto(imageUrl, mode);
+    const userContent = [
+      {
+        type: 'image_url',
+        image_url: {
+          url: imageUrl,
+          detail: 'auto',
+        },
+      },
+    ];
 
-    if (photoAnalysis.error === true) {
-      return photoAnalysis;
+    const model = this.getModel(mode);
+    const photoResult = await this.callOpenAI(
+      PROMPT_PHOTO_SYSTEM,
+      userContent,
+      model,
+      'Photo Analysis',
+    );
+
+    const photoValidated = await this.validateAnalysis(photoResult, mode);
+
+    if (photoValidated.error === true) {
+      return photoValidated;
     }
 
     // Step 2: Correct with user's text description
     const corrected = await this.correctAnalysis(
-      photoAnalysis,
+      photoValidated,
       description,
       mode,
     );
@@ -210,7 +247,7 @@ export class NutritionService {
     // Step 3: Validate the corrected analysis
     const validated = await this.validateAnalysis(corrected, mode);
 
-    return this.roundNutrition(validated);
+    return this.calculateAndRound(validated);
   }
 
   private async callOpenAI(
@@ -220,33 +257,23 @@ export class NutritionService {
     stepName: string,
   ): Promise<AnalyzeFoodResponseDto> {
     try {
-      const response = await axios.post(
-        this.apiBaseUrl,
-        {
-          model,
-          messages: [
-            {
-              role: 'system',
-              content: systemPrompt,
-            },
-            {
-              role: 'user',
-              content: userContent,
-            },
-          ],
-          max_tokens: 6000,
-          temperature: 0.2,
-        },
-        {
-          headers: {
-            'Content-Type': 'application/json',
-            Authorization: `Bearer ${this.apiKey}`,
+      const response = await this.openai.chat.completions.create({
+        model,
+        messages: [
+          {
+            role: 'system',
+            content: systemPrompt,
           },
-        },
-      );
+          {
+            role: 'user',
+            content: userContent,
+          },
+        ],
+        max_tokens: 6000,
+        temperature: 0.2,
+      });
 
-      const data = response.data as OpenAIResponse;
-      const content = data.choices[0]?.message?.content || '{}';
+      const content = response.choices[0]?.message?.content || '{}';
       const cleanedContent = this.cleanJson(content);
 
       let parsed: AnalyzeFoodResponseDto;

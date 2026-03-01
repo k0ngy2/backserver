@@ -36,7 +36,7 @@ npx prisma migrate dev --name init
 npm run start:dev
 ```
 
-Сервер запустится на `http://localhost:3000`
+Сервер запустится на `http://localhost:4000`
 
 ## 📚 Документация
 
@@ -101,7 +101,7 @@ src/
 ### Создать пользователя
 
 ```bash
-curl -X POST http://localhost:3000/users \
+curl -X POST http://localhost:4000/users \
   -H "Content-Type: application/json" \
   -d '{
     "username": "john_doe",
@@ -116,13 +116,13 @@ curl -X POST http://localhost:3000/users \
 ### Получить всех пользователей
 
 ```bash
-curl http://localhost:3000/users
+curl http://localhost:4000/users
 ```
 
 ### Обновить пользователя
 
 ```bash
-curl -X PATCH http://localhost:3000/users/1 \
+curl -X PATCH http://localhost:4000/users/1 \
   -H "Content-Type: application/json" \
   -d '{"age": 26}'
 ```
@@ -207,7 +207,7 @@ npx prisma migrate dev --name add_post_model
 
 Запустите миграцию: `npx prisma migrate dev --name init`
 
-### "Port 3000 is already in use"
+### "Port 4000 is already in use"
 
 Используйте другой порт: `PORT=3001 npm run start:dev`
 

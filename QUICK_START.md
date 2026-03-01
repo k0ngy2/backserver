@@ -26,14 +26,14 @@ npx prisma migrate dev --name init
 npm run start:dev
 ```
 
-Сервер запустится на `http://localhost:3000`
+Сервер запустится на `http://localhost:4000`
 
 ## 📋 API Примеры
 
 ### Создать пользователя
 
 ```bash
-curl -X POST http://localhost:3000/users \
+curl -X POST http://localhost:4000/users \
   -H "Content-Type: application/json" \
   -d '{
     "username": "john_doe",
@@ -48,13 +48,13 @@ curl -X POST http://localhost:3000/users \
 ### Получить всех пользователей
 
 ```bash
-curl http://localhost:3000/users
+curl http://localhost:4000/users
 ```
 
 ### Получить пользователя по ID
 
 ```bash
-curl http://localhost:3000/users/1
+curl http://localhost:4000/users/1
 ```
 
 ### Обновить пользователя

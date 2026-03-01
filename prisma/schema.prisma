@@ -14,11 +14,63 @@ datasource db {
 }
 
 model User {
-  id       Int     @id @default(autoincrement())
-  username String  @unique
-  age      Int?
-  height   Float?
-  weight   Float?
-  gender   String?
-  goal     String?
+  id                 Int        @id @default(autoincrement())
+  telegramId         String     @unique
+  age                Int?
+  height             Float?
+  weight             Float?
+  gender             String?
+  goal               String?
+  activity           String?
+  timeZone           String?
+  progress           Progress?
+  foodEntries        FoodEntry[]
+  referralStats      ReferralStats?
+}
+
+model Progress {
+  id              Int     @id @default(autoincrement())
+  telegramId      String  @unique
+  targetCalories  Float?
+  gainedCalories  Float?
+  targetProtein   Float?
+  targetFat       Float?
+  targetCarbs     Float?
+  gainedProtein   Float?
+  gainedFat       Float?
+  gainedCarbs     Float?
+  
+  user            User    @relation(fields: [telegramId], references: [telegramId], onDelete: Cascade)
+}
+
+model FoodEntry {
+  id            Int       @id @default(autoincrement())
+  telegramId    String
+  timestamp     DateTime  @default(now())
+  mealName      String
+  mealType      String    // Завтрак, Обед, Ужин, Перекус
+  nutrition     Json      // {per_100g: {calories, protein, fat, carbs}, total: {calories, protein, fat, carbs}}
+  isInDiary     Boolean   @default(true)  // текущая запись в дневнике?
+  isInChart     Boolean   @default(false) // отображается ли в графике?
+  
+  user          User      @relation(fields: [telegramId], references: [telegramId], onDelete: Cascade)
+  
+  @@index([telegramId])
+  @@index([timestamp])
+  @@index([isInDiary])
+  @@index([isInChart])
+}
+
+model ReferralStats {
+  id               Int     @id @default(autoincrement())
+  telegramId       String  @unique
+  referralCode     String  @unique
+  usedReferralCode String?
+  referralsCount   Int     @default(0)
+  paymentsCount    Int     @default(0)
+  bonusAccrued     Float   @default(0)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  
+  user             User    @relation(fields: [telegramId], references: [telegramId], onDelete: Cascade)
 }

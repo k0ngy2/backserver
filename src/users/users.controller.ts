@@ -7,6 +7,7 @@ import {
   Param,
   Delete,
   ParseIntPipe,
+  Query,
 } from '@nestjs/common';
 import {
   ApiTags,
@@ -14,6 +15,7 @@ import {
   ApiParam,
   ApiResponse,
   ApiBody,
+  ApiQuery,
 } from '@nestjs/swagger';
 import { UsersService } from './users.service';
 import { CreateUserDto } from './dto/create-user.dto';
@@ -29,20 +31,49 @@ export class UsersController {
   @ApiBody({ type: CreateUserDto })
   @ApiResponse({
     status: 201,
-    description: 'Пользователь успешно создан',
+    description: 'Пользователь успешно создан с targetCalories',
   })
   create(@Body() createUserDto: CreateUserDto) {
     return this.usersService.create(createUserDto);
   }
 
   @Get()
-  @ApiOperation({ summary: 'Получить всех пользователей' })
+  @ApiOperation({
+    summary: 'Получить пользователя по telegramId или всех пользователей',
+  })
+  @ApiQuery({
+    name: 'telegramId',
+    required: false,
+    description: 'Telegram ID пользователя',
+  })
   @ApiResponse({
     status: 200,
-    description: 'Список всех пользователей',
+    description: 'Пользователь(и) найден(ы)',
   })
-  findAll() {
-    return this.usersService.findAll();
+  async findByTelegramOrAll(@Query('telegramId') telegramId?: string) {
+    if (telegramId) {
+      return await this.usersService.findByTelegramId(telegramId);
+    }
+    return await this.usersService.findAll();
+  }
+
+  @Get('by-telegram/:telegramId')
+  @ApiOperation({ summary: 'Получить пользователя по Telegram ID' })
+  @ApiParam({
+    name: 'telegramId',
+    type: String,
+    description: 'Telegram ID пользователя',
+  })
+  @ApiResponse({
+    status: 200,
+    description: 'Пользователь найден',
+  })
+  @ApiResponse({
+    status: 404,
+    description: 'Пользователь не найден',
+  })
+  async findByTelegram(@Param('telegramId') telegramId: string) {
+    return await this.usersService.findByTelegramId(telegramId);
   }
 
   @Get(':id')
@@ -60,8 +91,8 @@ export class UsersController {
     status: 404,
     description: 'Пользователь не найден',
   })
-  findOne(@Param('id', ParseIntPipe) id: number) {
-    return this.usersService.findOne(id);
+  async findOne(@Param('id', ParseIntPipe) id: number) {
+    return await this.usersService.findOne(id);
   }
 
   @Patch(':id')
@@ -76,11 +107,15 @@ export class UsersController {
     status: 200,
     description: 'Пользователь успешно обновлен',
   })
-  update(
+  @ApiResponse({
+    status: 404,
+    description: 'Пользователь не найден',
+  })
+  async update(
     @Param('id', ParseIntPipe) id: number,
     @Body() updateUserDto: UpdateUserDto,
   ) {
-    return this.usersService.update(id, updateUserDto);
+    return await this.usersService.update(id, updateUserDto);
   }
 
   @Delete(':id')
@@ -94,7 +129,11 @@ export class UsersController {
     status: 200,
     description: 'Пользователь успешно удален',
   })
-  remove(@Param('id', ParseIntPipe) id: number) {
-    return this.usersService.remove(id);
+  @ApiResponse({
+    status: 404,
+    description: 'Пользователь не найден',
+  })
+  async remove(@Param('id', ParseIntPipe) id: number) {
+    return await this.usersService.remove(id);
   }
 }

@@ -66,7 +66,7 @@ npx prisma studio
 npm run start:dev
 ```
 
-Приложение будет доступно по адресу `http://localhost:3000`
+Приложение будет доступно по адресу `http://localhost:4000`
 
 ### Продакшн режим
 

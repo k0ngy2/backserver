@@ -1,17 +1,28 @@
-import { IsString, IsInt, IsOptional, IsNumber } from 'class-validator';
+import { IsString, IsInt, IsOptional, IsNumber, IsEnum } from 'class-validator';
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+
+export enum GenderEnum {
+  MALE = 'М',
+  FEMALE = 'Ж',
+}
+
+export enum GoalEnum {
+  WEIGHT_LOSS = 'Похудение',
+  MAINTENANCE = 'Поддержка',
+  MUSCLE_GAIN = 'Набор',
+}
 
 export class CreateUserDto {
   @ApiProperty({
-    example: 'john_doe',
-    description: 'Имя пользователя',
+    example: '123456789',
+    description: 'Telegram ID пользователя',
   })
   @IsString()
-  username: string;
+  telegramId: string;
 
   @ApiPropertyOptional({
     example: 30,
-    description: 'Возраст пользователя',
+    description: 'Возраст пользователя (число)',
   })
   @IsOptional()
   @IsInt()
@@ -34,18 +45,52 @@ export class CreateUserDto {
   weight?: number;
 
   @ApiPropertyOptional({
-    example: 'male',
-    description: 'Пол (male/female)',
+    example: 'М',
+    description: 'Пол (М или Ж)',
   })
   @IsOptional()
   @IsString()
   gender?: string;
 
   @ApiPropertyOptional({
-    example: 'weight_loss',
-    description: 'Цель (weight_loss/muscle_gain/maintenance)',
+    example: 'Похудение',
+    description: 'Цель (Похудение, Поддержка, Набор)',
   })
   @IsOptional()
   @IsString()
   goal?: string;
+
+  @ApiPropertyOptional({
+    example: 'Средняя активность',
+    description:
+      'Уровень активности (Минимальная активность, Лёгкая активность, Средняя активность, Высокая активность)',
+  })
+  @IsOptional()
+  @IsString()
+  activity?: string;
+
+  @ApiPropertyOptional({
+    example: 'UTC+2',
+    description: 'Временная зона (например UTC+2, UTC+3, UTC-5)',
+  })
+  @IsOptional()
+  @IsString()
+  timeZone?: string;
+
+  @ApiPropertyOptional({
+    example: 'test',
+    description: 'Режим работы (test - gpt-4o-mini, deployment - gpt-5)',
+    enum: ['test', 'deployment'],
+  })
+  @IsOptional()
+  @IsString()
+  mode?: string;
+
+  @ApiPropertyOptional({
+    example: '12345678',
+    description: 'Использованный реферальный код (8-значный код цифр)',
+  })
+  @IsOptional()
+  @IsString()
+  usedReferralCode?: string;
 }

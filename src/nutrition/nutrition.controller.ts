@@ -53,7 +53,7 @@ export class NutritionController {
     required: false,
     enum: ['test', 'deployment'],
     description:
-      'Режим API: "test" (gpt-4o-mini, быстро, дешево) или "deployment" (gpt-4o, точнее). По умолчанию: "test"',
+      'Режим API: "test" (gpt-4o-mini, быстро, дешево) или "deployment" (gpt-5, точнее). По умолчанию: "test"',
   })
   @ApiResponse({
     status: 200,
@@ -81,7 +81,7 @@ export class NutritionController {
     // Validate mode parameter
     if (mode !== 'deployment' && mode !== 'test') {
       throw new BadRequestException(
-        'Invalid mode. Use "deployment" (gpt-4o) or "test" (gpt-4o-mini). Default is "test".',
+        'Invalid mode. Use "deployment" (gpt-5) or "test" (gpt-4o-mini). Default is "test".',
       );
     }
 

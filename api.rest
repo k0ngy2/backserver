@@ -86,3 +86,147 @@ Content-Type: {{contentType}}
   "gender": "male",
   "goal": "maintain"
 }
+
+### ===== DIARY ENDPOINTS =====
+
+### Добавить запись в дневник (Завтрак)
+POST {{baseUrl}}/diary/add-to-diary
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "123456789",
+  "mealName": "Каша с молоком и бананом",
+  "calories": 250,
+  "protein": 8,
+  "fat": 5,
+  "carbs": 45,
+  "mealType": "Завтрак"
+}
+
+### Добавить запись в дневник (Обед)
+POST {{baseUrl}}/diary/add-to-diary
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "123456789",
+  "mealName": "Борщ со сметаной и черным хлебом",
+  "calories": 350,
+  "protein": 15,
+  "fat": 12,
+  "carbs": 40,
+  "mealType": "Обед"
+}
+
+### Добавить запись в дневник (Ужин)
+POST {{baseUrl}}/diary/add-to-diary
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "123456789",
+  "mealName": "Рыба запечённая с овощами",
+  "calories": 380,
+  "protein": 35,
+  "fat": 15,
+  "carbs": 20,
+  "mealType": "Ужин"
+}
+
+### Добавить запись в дневник (Перекус)
+POST {{baseUrl}}/diary/add-to-diary
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "123456789",
+  "mealName": "Яблоко",
+  "calories": 80,
+  "protein": 0.3,
+  "fat": 0.2,
+  "carbs": 21,
+  "mealType": "Перекус"
+}
+
+### Получить текущий дневник пользователя
+GET {{baseUrl}}/diary/123456789
+
+### Получить дневник по типу приема пищи (Завтрак)
+GET {{baseUrl}}/diary/123456789/by-type?mealType=%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA
+
+### Получить дневник по типу приема пищи (Обед)
+GET {{baseUrl}}/diary/123456789/by-type?mealType=%D0%9E%D0%B1%D0%B5%D0%B4
+
+### Получить статистику дневника
+GET {{baseUrl}}/diary/123456789/stats
+
+### Удалить запись из дневника (оставляет в истории)
+POST {{baseUrl}}/diary/123456789/remove/1
+
+### Добавить запись обратно в дневник
+POST {{baseUrl}}/diary/123456789/restore/1
+
+### Очистить дневник (обнулить все записи)
+POST {{baseUrl}}/diary/123456789/reset
+
+### ===== HISTORY ENDPOINTS =====
+
+### Получить полную историю всех записей
+GET {{baseUrl}}/history/123456789
+
+### Получить историю по типу приема пищи (Завтрак)
+GET {{baseUrl}}/history/123456789/by-type?mealType=%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA
+
+### Получить историю за период времени
+GET {{baseUrl}}/history/123456789/date-range?startDate=2026-02-20&endDate=2026-02-22
+
+### Получить статистику полной истории
+GET {{baseUrl}}/history/123456789/stats
+
+### Получить статистику по типам приема пищи
+GET {{baseUrl}}/history/123456789/meal-type-stats
+### ===== REFERRALS ENDPOINTS =====
+
+### Получить статистику рефералов пользователя
+GET {{baseUrl}}/referrals/123456789
+
+### Применить реферальный код при регистрации нового пользователя
+POST {{baseUrl}}/referrals/use-code
+Content-Type: {{contentType}}
+
+{
+  "newUserTelegramId": "987654321",
+  "referralCode": "87654321"
+}
+
+### Зафиксировать платеж пользователя (увеличить счетчик платежей у рефере)
+POST {{baseUrl}}/referrals/payment
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "987654321"
+}
+
+### Начислить бонусы рефереру
+POST {{baseUrl}}/referrals/bonus
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "987654321",
+  "amount": 100.00
+}
+
+### Получить список всех рефереров (пользователей по вашему коду)
+GET {{baseUrl}}/referrals/123456789/my-referrals
+
+### Создать пользователя с использованием реферального кода
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "telegramId": "555666777",
+  "age": 28,
+  "height": 175,
+  "weight": 80,
+  "gender": "М",
+  "goal": "Похудение",
+  "activity": "Средняя активность",
+  "referralCode": "87654321"
+}

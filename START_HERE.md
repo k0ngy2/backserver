@@ -22,7 +22,7 @@ npx prisma migrate dev --name init
 npm run start:dev
 ```
 
-Сервер будет доступен на `http://localhost:3000`
+Сервер будет доступен на `http://localhost:4000`
 
 ---
 
@@ -49,18 +49,18 @@ npm run start:dev
 
 ```bash
 # Создать пользователя
-curl -X POST http://localhost:3000/users \
+curl -X POST http://localhost:4000/users \
   -H "Content-Type: application/json" \
   -d '{"username":"test_user","age":25}'
 
 # Получить всех пользователей
-curl http://localhost:3000/users
+curl http://localhost:4000/users
 ```
 
 ### Способ 3: Использовать Postman
 
 1. Импортируйте эндпоинты из `api.rest`
-2. Или создайте вручную POST запрос на `http://localhost:3000/users`
+2. Или создайте вручную POST запрос на `http://localhost:4000/users`
 
 ---
 
@@ -256,5 +256,5 @@ A: Установите `@nestjs/swagger`, см. документацию NestJS
 
 1. `.env` файл содержит правильный пароль
 2. БД доступна из вашей сети
-3. Порт 3000 не занят другим приложением
+3. Порт 4000 не занят другим приложением
 4. Все зависимости установлены: `npm install`

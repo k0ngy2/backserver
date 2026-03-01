@@ -1,0 +1,335 @@
+
+> 123@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m07:43:19[0m] Starting compilation in watch mode...
+
+[[90m07:43:21[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +39ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25016  - [39m19.02.2026, 07:43:23 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +39ms[39m
+🚀 Server is running on http://localhost:4004
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[2J[3J[H[[90m07:54:08[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:09[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +35ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +55ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +4ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 27408  - [39m19.02.2026, 07:54:10 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +154ms[39m
+🚀 Server is running on http://localhost:4001
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[2J[3J[H[[90m07:54:14[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:14[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +22ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +49ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:15 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 26260  - [39m19.02.2026, 07:54:16 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +47ms[39m
+[31m[Nest] 26260  - [39m19.02.2026, 07:54:16 [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::4001[39m[38;5;3m +0ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::4001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\platform-express\adapters\express-adapter.js:127:32)
+    at C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:178:16)
+    at async bootstrap (C:\Users\k0ng999\Desktop\EatBotBackSERVER\src\main.ts:56:3) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 4001
+}
+
+Node.js v24.12.0
+[2J[3J[H[[90m07:54:19[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:19[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +20ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +48ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17800  - [39m19.02.2026, 07:54:20 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +52ms[39m
+[31m[Nest] 17800  - [39m19.02.2026, 07:54:20 [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::4000[39m[38;5;3m +1ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::4000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\platform-express\adapters\express-adapter.js:127:32)
+    at C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:178:16)
+    at async bootstrap (C:\Users\k0ng999\Desktop\EatBotBackSERVER\src\main.ts:56:3) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 4000
+}
+
+Node.js v24.12.0
+[2J[3J[H[[90m07:54:23[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:23[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m07:54:24[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:25[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +19ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +45ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 24792  - [39m19.02.2026, 07:54:26 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +48ms[39m
+🚀 Server is running on http://localhost:4000
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[2J[3J[H[[90m07:54:29[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:30[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +14ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +38ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2936  - [39m19.02.2026, 07:54:31 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +140ms[39m
+🚀 Server is running on http://localhost:4001
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[2J[3J[H[[90m07:54:33[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:33[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +22ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +52ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 21464  - [39m19.02.2026, 07:54:34 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +54ms[39m
+[31m[Nest] 21464  - [39m19.02.2026, 07:54:34 [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::4001[39m[38;5;3m +0ms[39m
+node:net:1940
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::4001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at ExpressAdapter.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\platform-express\adapters\express-adapter.js:127:32)
+    at C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (C:\Users\k0ng999\Desktop\EatBotBackSERVER\node_modules\@nestjs\core\nest-application.js:178:16)
+    at async bootstrap (C:\Users\k0ng999\Desktop\EatBotBackSERVER\src\main.ts:56:3) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 4001
+}
+
+Node.js v24.12.0
+[2J[3J[H[[90m07:54:43[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:44[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +17ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +38ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19872  - [39m19.02.2026, 07:54:45 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +146ms[39m
+🚀 Server is running on http://localhost:4000
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[2J[3J[H[[90m07:54:55[0m] File change detected. Starting incremental compilation...
+
+[[90m07:54:55[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +18ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNutritionModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:56 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +40ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/by-telegram/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProgressController {/progress}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId/goal, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/progress/:telegramId, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNutritionController {/food-analysis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/food-analysis/analyze, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:54:57 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +47ms[39m
+🚀 Server is running on http://localhost:4000
+Application started at http://localhost:4000
+Swagger UI available at http://localhost:4000/api
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:15 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m📍 GET / - User Agent: curl/8.15.0[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:15 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m✅ GET / - 2ms[39m
+[95m[Nest] 4916  - [39m19.02.2026, 07:55:15 [95m  DEBUG[39m [38;5;3m[HTTP] [39m[95m📤 Response: "Hello World!"[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:27 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m📍 POST /users - User Agent: curl/8.15.0[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:28 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m✅ POST /users - 1100ms[39m
+[95m[Nest] 4916  - [39m19.02.2026, 07:55:28 [95m  DEBUG[39m [38;5;3m[HTTP] [39m[95m📤 Response: {"id":1,"telegramId":"testuser2026","age":28,"height":175,"weight":72,"gender":"�","goal":"���������","activity":"������� ����������","targetCalories":1745}[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:34 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m📍 POST /users - User Agent: curl/8.15.0[39m
+[32m[Nest] 4916  - [39m19.02.2026, 07:55:35 [32m    LOG[39m [38;5;3m[HTTP] [39m[32m✅ POST /users - 935ms[39m
+[95m[Nest] 4916  - [39m19.02.2026, 07:55:35 [95m  DEBUG[39m [38;5;3m[HTTP] [39m[95m📤 Response: {"id":2,"telegramId":"test111","age":25,"height":170,"weight":75,"gender":"�","goal":"���������","activity":"������� ����������","targetCalories":1640}[39m

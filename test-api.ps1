@@ -1,7 +1,7 @@
 #!/usr/bin/env pwsh
 # PowerShell script to test the food analysis API
 
-$apiUrl = "http://localhost:3000/food-analysis/analyze"
+$apiUrl = "http://localhost:4000/food-analysis/analyze"
 
 # Test 1: Analyze text description
 Write-Host "=== Test 1: Analyzing text description ===" -ForegroundColor Cyan
